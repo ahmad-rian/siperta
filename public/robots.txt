@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /settings
+Disallow: /login
+
+# AI crawlers — see /llms.txt for a structured site summary
+
+Sitemap: /sitemap.xml
